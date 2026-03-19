@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+env/
+venv/
+
+# LocalStack data
+localstack-data/
+
+# Streamlit cache
+.cache/
+
+# OS files
+.DS_Store
